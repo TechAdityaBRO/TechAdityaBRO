@@ -417,7 +417,7 @@ npm · pnpm · yarn · bun · go install · winget
 <a href="https://youtube.com/@ProGroup_24">
   <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0a0a1a" alt="YouTube"/>
 </a>
-<a href="https://www.instagram.com/@progroup_24">
+<a href="https://www.instagram.com/progroup_24/">
   <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0a0a1a" alt="Instagram"/>
 </a>
 <a href="https://www.linkedin.com/in/ProGroup">
@@ -435,7 +435,7 @@ npm · pnpm · yarn · bun · go install · winget
 <a href="https://medium.com/@adityakumarsethi">
   <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white&labelColor=0a0a1a" alt="Medium"/>
 </a>
-<a href="https://twitch.tv/@progroup_24">
+<a href="https://www.twitch.tv/progroup_24">
   <img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white&labelColor=0a0a1a" alt="Twitch"/>
 </a>
 <a href="https://tiktok.com/@ProGroup_24">
@@ -444,7 +444,7 @@ npm · pnpm · yarn · bun · go install · winget
 <a href="https://codepen.io/@TechAdityaBRO">
   <img src="https://img.shields.io/badge/CodePen-000000?style=for-the-badge&logo=codepen&logoColor=white&labelColor=0a0a1a" alt="CodePen"/>
 </a>
-<a href="https://mastodon.social/@techadityabro@mastodon.social">
+<a href="https://mastodon.social/@techadityabro">
   <img src="https://img.shields.io/badge/Mastodon-2B90D9?style=for-the-badge&logo=mastodon&logoColor=white&labelColor=0a0a1a" alt="Mastodon"/>
 </a>
 <a href="https://in.pinterest.com/ProGroup_24/">
