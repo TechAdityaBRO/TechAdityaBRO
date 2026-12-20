@@ -55,13 +55,13 @@ name: Aditya Kumar Sethi
 location: India 🇮🇳
 role: Student · Full-Stack Developer · Founder of BRO GANG
 company: ProGroupco
-current_focus: PGlove Browser · BRO GANG · Pro AI
+current_focus: PGlove Chromium/CEF Browser · BRO GANG · Pro AI
 learning: WebGPU · Rust · Game Dev · AI Systems
 hobbies: Gaming · Building weird projects · Shipping fast
 fun_fact: "I ship code faster than I test it."
 ```
 
-- 🔭 Currently building **[PGlove Browser](https://pglove.jo3.org/)** — the browser that breaks so you don't have to
+- 🔭 Building **[PGlove Browser](https://pglove.jo3.org/)** — maintaining the v1.x project while developing a next-generation Chromium/CEF desktop browser
 - ⚡ Founder of **[BRO GANG](https://brogang.techaditya.workers.dev/)** — 38 members strong since 2022
 - 🤖 Working on **[Pro AI](https://progroupai.created.app/)** — powered by Gemini 2.5 Pro
 - 🔍 Building **[Nexa Search](https://nexasearch.pages.dev/)** — privacy-first search, no tracking
@@ -92,15 +92,17 @@ fun_fact: "I ship code faster than I test it."
   <img src="https://camo.githubusercontent.com/1bafcada72bfea6fc0274970de5e02df362776ca2ea3a36c4ab38fc5adba5f3f/68747470733a2f2f696d672e697463682e7a6f6e652f6157316e4c7a49354d7a6b794e7a45334c6e42755a773d3d2f333437783530302f50536a3567392e706e67" width="180" alt="PGlove"/>
 </a>
 
-**The browser that breaks so you don't have to.**
+**An experimental browser project, evolving toward a native Chromium/CEF desktop browser.**
 
-`v1.0.3 Stable` · Windows x64 · Open Source
+`v1.0.3 Stable` · Next-gen CEF host in development · Open Source
+
+The Windows x64 CEF host source and installer workflow are in progress. The host has not yet been built or smoke-tested; the custom UI is not integrated and no new installer is published.
 
 [![NPM](https://img.shields.io/badge/npm-%40techadityabro%2Fpglove--stable-CB3837?style=flat-square&logo=npm&logoColor=white)](#)
 [![NuGet](https://img.shields.io/badge/NuGet-PGloveCore-004880?style=flat-square&logo=nuget&logoColor=white)](#)
 [![Winget](https://img.shields.io/badge/winget-TechAditya.PGlove-0078D4?style=flat-square&logo=windows&logoColor=white)](#)
 
-[**Download →**](https://pglove.jo3.org/) · [**Source →**](https://codeberg.org/TechAditya/PGlove/)
+[**Website →**](https://pglove.jo3.org/) · [**GitHub →**](https://github.com/TechAdityaBRO/PGlove) · [**Windows release branch →**](https://github.com/TechAdityaBRO/PGlove/tree/feature/windows11-release-pipeline)
 
 </td>
 <td width="50%" align="center">
