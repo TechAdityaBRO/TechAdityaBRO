@@ -392,6 +392,21 @@ npm · pnpm · yarn · bun · go install · winget
   <img src="https://raw.githubusercontent.com/TechAdityaBRO/TechAdityaBRO/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake"/>
 </a>
 
+## 🕷️ Spider-Verse Appreciation
+
+A fan appreciation of *Spider-Man: Across the Spider-Verse*.
+
+**Credits and rights:**
+- **Marvel** — original Spider-Man characters and Marvel Comics source material.
+- **Sony Pictures Animation** — feature animation studio.
+- **Columbia Pictures / Sony Pictures** — film production and distribution.
+
+The film is directed by Joaquim Dos Santos, Kemp Powers, and Justin K. Thompson.
+
+Artwork and characters remain the property of their respective copyright holders. This profile is not affiliated with or endorsed by Marvel or Sony.
+
+[Official film page and credits — Sony Pictures](https://www.sonypictures.com/movies/spidermanacrossthespiderverse) · [Sony Pictures Animation](https://www.sonypicturesanimation.com/projects/films/spider-man-spider-verse-sequel)
+
 </div>
 
 <br/>
