@@ -55,17 +55,20 @@ name: Aditya Kumar Sethi
 location: India 🇮🇳
 role: Student · Full-Stack Developer · Founder of BRO GANG
 company: ProGroupco
-current_focus: PGlove Chromium/CEF Browser · BRO GANG · Pro AI
-learning: WebGPU · Rust · Game Dev · AI Systems
+current_focus: Aditya Linux · Oreboot · PGlove · AdityaOS
+learning: Rust · C++ · Linux internals · WebGPU · Cybersecurity fundamentals
 hobbies: Gaming · Building weird projects · Shipping fast
 fun_fact: "I ship code faster than I test it."
 ```
 
-- 🔭 Building **[PGlove Browser](https://pglove.jo3.org/)** — maintaining the v1.x project while developing a next-generation Chromium/CEF desktop browser
+- 🔭 Building **[PGlove Browser](https://pglove.jo3.org/)** — v1.x remains the legacy stable line; the separate v2.x Chromium/CEF desktop and Android WebView tracks are still being integrated and tested
+- 🐧 Developing **[Aditya Linux](https://adityalinux.isroot.in/)** — an experimental Arch-based distribution with a Hyprland desktop and Archiso live image
+- 🧩 Building **[Oreboot](https://github.com/TechAdityaBRO/oreboot)** — an experimental x86_64 OS kernel and userspace project; still early development
+- 🪟 Maintaining **[AdityaOS](https://github.com/TechAdityaBRO/AdityaOS)** — a Windows 11 setup and customization tool, not a separate operating system
 - ⚡ Founder of **[BRO GANG](https://brogang.techaditya.workers.dev/)** — 38 members strong since 2022
-- 🤖 Working on **[Pro AI](https://progroupai.created.app/)** — powered by Gemini 2.5 Pro
-- 🔍 Building **[Nexa Search](https://nexasearch.pages.dev/)** — privacy-first search, no tracking
-- 🧠 Running **[BRO GANG AI](https://brogang.techaditya.workers.dev/)** — Llama 3.3 70B on Cloudflare Workers AI
+- 🤖 Working on **[Pro AI](https://progroupai.created.app/)** — a conversational AI project for ProGroupco
+- 🔍 Building **[Nexa Search](https://nexasearch.pages.dev/)** — a focused web-search experience
+- 🧠 Building **[BRO GANG AI](https://brogang.techaditya.workers.dev/)** — an AI assistant for the BRO GANG community
 - ⌨️ Building **[Bro Gang AI CLI](https://brogangaicli.pages.dev/)** — free, open source AI coding agent for your terminal
 - 🎮 Running **[BroGangMC](https://brogangsmp.site.je/)** — our Minecraft SMP server
 - 💬 Ask me about **Web Dev, Three.js, Game Dev, AI Systems, or anything tech**
@@ -89,20 +92,19 @@ fun_fact: "I ship code faster than I test it."
 
 ### 🌐 PGlove Browser
 <a href="https://pglove.jo3.org/">
-  <img src="https://camo.githubusercontent.com/1bafcada72bfea6fc0274970de5e02df362776ca2ea3a36c4ab38fc5adba5f3f/68747470733a2f2f696d672e697463682e7a6f6e652f6157316e4c7a49354d7a6b794e7a45334c6e42755a773d3d2f333437783530302f50536a3567392e706e67" width="180" alt="PGlove"/>
+  <img src="https://pglove.jo3.org/logo.gif" width="180" alt="PGlove"/>
 </a>
 
-**An experimental browser project, evolving toward a native Chromium/CEF desktop browser.**
+**An open-source browser project with two distinct development tracks.**
 
-`v1.0.3 Stable` · Next-gen CEF host in development · Open Source
+`v1.0.3` legacy stable · `v2.x` Chromium/CEF + Android WebView in development
 
-The Windows x64 CEF host source and installer workflow are in progress. The host has not yet been built or smoke-tested; the custom UI is not integrated and no new installer is published.
+The new desktop UI and browser workflows are still being integrated and validated. Check GitHub Releases for actual downloadable builds; CI builds or tags alone do not mean a finished browser has shipped.
 
-[![NPM](https://img.shields.io/badge/npm-%40techadityabro%2Fpglove--stable-CB3837?style=flat-square&logo=npm&logoColor=white)](#)
-[![NuGet](https://img.shields.io/badge/NuGet-PGloveCore-004880?style=flat-square&logo=nuget&logoColor=white)](#)
-[![Winget](https://img.shields.io/badge/winget-TechAditya.PGlove-0078D4?style=flat-square&logo=windows&logoColor=white)](#)
+[![NPM](https://img.shields.io/badge/npm-%40techadityabro%2Fpglove--stable-CB3837?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/package/@techadityabro/pglove-stable)
+[![NuGet](https://img.shields.io/badge/NuGet-PGloveCore-004880?style=flat-square&logo=nuget&logoColor=white)](https://www.nuget.org/packages/PGloveCore)
 
-[**Website →**](https://pglove.jo3.org/) · [**GitHub →**](https://github.com/TechAdityaBRO/PGlove) · [**Windows release branch →**](https://github.com/TechAdityaBRO/PGlove/tree/feature/windows11-release-pipeline)
+[**Website →**](https://pglove.jo3.org/) · [**GitHub →**](https://github.com/TechAdityaBRO/PGlove) · [**Releases →**](https://github.com/TechAdityaBRO/PGlove/releases) · [**Builds →**](https://github.com/TechAdityaBRO/PGlove/actions)
 
 </td>
 <td width="50%" align="center">
@@ -116,9 +118,9 @@ The Windows x64 CEF host source and installer workflow are in progress. The host
 
 Gaming · Tech · Community · East Side
 
-[![Status](https://img.shields.io/badge/status-live-5dd65d?style=flat-square)](#)
-[![Members](https://img.shields.io/badge/members-38-ff3b9e?style=flat-square)](#)
-[![Founded](https://img.shields.io/badge/founded-2022-00e5ff?style=flat-square)](#)
+![Status](https://img.shields.io/badge/status-live-5dd65d?style=flat-square)
+![Members](https://img.shields.io/badge/members-38-ff3b9e?style=flat-square)
+![Founded](https://img.shields.io/badge/founded-2022-00e5ff?style=flat-square)
 
 [**Visit Site →**](https://brogang.techaditya.workers.dev/) · [**Discord →**](https://discord.gg/TSWg34Zets)
 
@@ -136,7 +138,7 @@ Gaming · Tech · Community · East Side
 
 Built for students, engineers, and anyone who needs it.
 
-[![Live](https://img.shields.io/badge/status-live-5dd65d?style=flat-square)](#)
+![Live](https://img.shields.io/badge/status-live-5dd65d?style=flat-square)
 
 [**Try It →**](https://instacalcc.pages.dev/)
 
@@ -152,7 +154,7 @@ Built for students, engineers, and anyone who needs it.
 
 Chat, ask, explore — AI for everyone.
 
-[![Live](https://img.shields.io/badge/status-live-5dd65d?style=flat-square)](#)
+![Live](https://img.shields.io/badge/status-live-5dd65d?style=flat-square)
 
 [**Chat Now →**](https://progroupai.created.app/)
 
@@ -166,11 +168,11 @@ Chat, ask, explore — AI for everyone.
   <img src="https://img.shields.io/badge/%F0%9F%94%8D-Nexa%20Search-00e5ff?style=for-the-badge&labelColor=0a0a1a" height="60" alt="Nexa Search"/>
 </a>
 
-**Privacy-first search engine.**
+**A focused web-search experience.**
 
-No ads, no tracking pixels, no sold browsing history. 0.4s avg response.
+Designed around useful results, a clean interface, and less noise.
 
-[![Live](https://img.shields.io/badge/status-live-5dd65d?style=flat-square)](#)
+![Live](https://img.shields.io/badge/status-live-5dd65d?style=flat-square)
 
 [**Search Now →**](https://nexasearch.pages.dev/)
 
@@ -186,7 +188,7 @@ No ads, no tracking pixels, no sold browsing history. 0.4s avg response.
 
 Powered by Llama 3.3 70B on Cloudflare Workers AI. Ask about BRO GANG, PGlove, or anything.
 
-[![Live](https://img.shields.io/badge/status-live-5dd65d?style=flat-square)](#)
+![Live](https://img.shields.io/badge/status-live-5dd65d?style=flat-square)
 
 [**Try It →**](https://brogang.techaditya.workers.dev/)
 
@@ -202,14 +204,32 @@ Powered by Llama 3.3 70B on Cloudflare Workers AI. Ask about BRO GANG, PGlove, o
 
 npm · pnpm · yarn · bun · go install · winget
 
-[![npm](https://img.shields.io/badge/npm-%40brogang%2Fcli-CB3837?style=flat-square&logo=npm&logoColor=white)](#)
-[![Live](https://img.shields.io/badge/status-live-5dd65d?style=flat-square)](#)
+![npm](https://img.shields.io/badge/npm-%40brogang%2Fcli-CB3837?style=flat-square&logo=npm&logoColor=white)
+![Live](https://img.shields.io/badge/status-live-5dd65d?style=flat-square)
 
 [**Install Now →**](https://brogangaicli.pages.dev/) · [**Source →**](https://github.com/TechAdityaBRO/brogang-cli)
 
 </td>
 </tr>
 </table>
+
+<br/>
+
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+<!--                       SYSTEMS & OS PROJECTS                              -->
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+
+<div align="center">
+
+## 🧪 Systems & OS Projects
+
+| Project | What it is | Current status |
+|:--|:--|:--|
+| [**Aditya Linux**](https://github.com/TechAdityaBRO/AdityaLinux) · [Website](https://adityalinux.isroot.in/) | Experimental Arch-based Linux distribution with Hyprland, Archiso and a guided install path. | v0.1.1 prerelease; VM testing, not a stable release. |
+| [**Oreboot**](https://github.com/TechAdityaBRO/oreboot) | Experimental x86_64 operating-system kernel and userspace foundations. | Early development; not yet a complete desktop OS. |
+| [**AdityaOS**](https://github.com/TechAdityaBRO/AdityaOS) | Windows 11 setup/customization utility with reversible preference controls and EXE/MSI packaging. | Developer-focused Windows tool; not a separate OS. |
+
+</div>
 
 <br/>
 
@@ -392,25 +412,9 @@ npm · pnpm · yarn · bun · go install · winget
   <img src="https://raw.githubusercontent.com/TechAdityaBRO/TechAdityaBRO/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake"/>
 </a>
 
-## 🕷️ Spider-Verse Appreciation
-
-A fan appreciation of *Spider-Man: Across the Spider-Verse*.
-
-**Credits and rights:**
-- **Marvel** — original Spider-Man characters and Marvel Comics source material.
-- **Sony Pictures Animation** — feature animation studio.
-- **Columbia Pictures / Sony Pictures** — film production and distribution.
-
-The film is directed by Joaquim Dos Santos, Kemp Powers, and Justin K. Thompson.
-
-Artwork and characters remain the property of their respective copyright holders. This profile is not affiliated with or endorsed by Marvel or Sony.
-
-[Official film page and credits — Sony Pictures](https://www.sonypictures.com/movies/spidermanacrossthespiderverse) · [Sony Pictures Animation](https://www.sonypicturesanimation.com/projects/films/spider-man-spider-verse-sequel)
-
 </div>
 
 <br/>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=500&color=FF3B9E&center=true&vCenter=true&width=700&height=80&lines=1%2C547+Contributions+in+2026+%F0%9F%9A%80;156+Contributions+in+the+Last+Year;Building+Daily+%E2%9A%A1" alt="Contribution Stats"/>
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=TechAdityaBRO&theme=radical" alt="Profile Summary"/>
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
 <!--                          ANIMATED SOCIALS                                -->
@@ -444,9 +448,6 @@ Artwork and characters remain the property of their respective copyright holders
 <a href="https://www.reddit.com/r/ProCity/">
   <img src="https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white&labelColor=0a0a1a" alt="Reddit"/>
 </a>
-<a href="https://stackoverflow.com/users/aditya-kumar-sethi">
-  <img src="https://img.shields.io/badge/Stack_Overflow-FE7A16?style=for-the-badge&logo=stackoverflow&logoColor=white&labelColor=0a0a1a" alt="Stack Overflow"/>
-</a>
 <a href="https://medium.com/@adityakumarsethi">
   <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white&labelColor=0a0a1a" alt="Medium"/>
 </a>
@@ -455,9 +456,6 @@ Artwork and characters remain the property of their respective copyright holders
 </a>
 <a href="https://tiktok.com/@ProGroup_24">
   <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white&labelColor=0a0a1a" alt="TikTok"/>
-</a>
-<a href="https://codepen.io/@TechAdityaBRO">
-  <img src="https://img.shields.io/badge/CodePen-000000?style=for-the-badge&logo=codepen&logoColor=white&labelColor=0a0a1a" alt="CodePen"/>
 </a>
 <a href="https://mastodon.social/@techadityabro">
   <img src="https://img.shields.io/badge/Mastodon-2B90D9?style=for-the-badge&logo=mastodon&logoColor=white&labelColor=0a0a1a" alt="Mastodon"/>
